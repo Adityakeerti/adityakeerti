@@ -85,7 +85,7 @@ I build **AI/ML applications and the Python/TypeScript backends that ship them**
 ### Additional Projects
 
 - **[CampusIntel](https://github.com/Adityakeerti/CampusIntel)** — Multi-service campus platform with a **LangGraph + FAISS** RAG assistant, marksheet correction workflow (YOLOv8 / Table Transformer / OCR), and camera-barcode library system. &nbsp;·&nbsp; [Live Site](https://campusintel-phase2.onrender.com/)
-- **[IME-MariTHON](https://github.com/Adityakeerti/IME-MariTHON)** — **1st Place, MariTHON National Hackathon**: maritime Statement of Facts (SOF) document extraction and laytime calculator.
+- **MariTHON Maritime SOF Extractor** *(repo private — adopted by IME)* — **1st Place, MariTHON National Hackathon**: maritime Statement of Facts (SOF) document extraction and laytime calculator.
 - **[DOC-OC v2](https://github.com/Adityakeerti/DOC-OC-LLM)** — Offline local VLM marksheet extractor (**Gemma 4 E2B** on `llama.cpp` + GBNF constrained decoding, `27 s → 6.3 s` / page on a 6 GB RTX 4050, evaluated on 37 marksheets). &nbsp;·&nbsp; [Live Demo](https://doc-oc-llm.vercel.app/)
 - **[Stillroom (fal-creative-agent)](https://github.com/Adityakeerti/fal-creative-agent)** — Conversational product-image generation and iterative editing agent with before/after comparison and run recovery.
 
