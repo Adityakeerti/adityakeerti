@@ -1,134 +1,130 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:0d0d0d&height=160&section=header&text=hey%2C+i%27m+aditya+%F0%9F%91%8B&fontSize=38&fontColor=c9a96e&fontAlignY=45&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:0d0d0d&height=150&section=header&text=Adityakeerti&fontSize=42&fontColor=c9a96e&fontAlignY=46&animation=fadeIn" width="100%" alt="Adityakeerti"/>
 
-*final-year AI/ML student. i build models, and the backends that make them usable.*
+**AI/ML & Backend Engineer · Final-Year B.Tech CSE (AI/ML) @ Graphic Era Hill University**  
+Dehradun, India · Open to entry-level AI/ML & Software Engineering roles
 
-[![Portfolio](https://img.shields.io/badge/see_my_work-adityakeerti.vercel.app-c9a96e?style=flat-square&labelColor=0d0d0d)](https://adityakeerti.vercel.app/)
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-adityakeerti.vercel.app-c9a96e?style=flat-square&labelColor=0d0d0d)](https://adityakeerti.vercel.app/)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/let's_connect-LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d)](https://linkedin.com/in/adityakeerti)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fadityakeerti-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d)](https://www.linkedin.com/in/adityakeerti/)
 &nbsp;
-[![Email](https://img.shields.io/badge/say_hello-Gmail-c9a96e?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d0d)](mailto:adityacodes404@gmail.com)
+[![Email](https://img.shields.io/badge/Email-adityacodes404%40gmail.com-c9a96e?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d0d)](mailto:adityacodes404@gmail.com)
 
 </div>
 
 ---
 
-```python
-class Aditya:
-    studying   = "B.Tech CSE (AI/ML) @ Graphic Era Hill University, 2023 – 2027"
-    location   = "Dehradun, India 🏔️"
-    works_on   = ["LLM document extraction", "reinforcement learning", "agentic AI", "Python backends"]
-    stack      = ["PyTorch", "LangGraph", "FastAPI", "llama.cpp", "PostgreSQL"]
-    looking_for = "entry-level AI/ML and software engineering roles"
-```
+## About
+
+I build **AI/ML applications and the Python/TypeScript backends that ship them** — focused on reinforcement learning, agentic AI workflows, RAG pipelines, and reliable document extraction.
+
+- **Currently building:** **HireSense Portal** *(Final-Year Project)* — explainable candidate ranking & recruitment intelligence portal *(private while in active development)*.
+- **Core focus:** PyTorch · LangGraph · MCP · FastAPI · PostgreSQL/pgvector · TypeScript / React / Next.js
+- **Education:** B.Tech CSE (AI/ML), Graphic Era Hill University, Dehradun (`2023 – Present`, CGPA `7.55/10`)
 
 ---
 
-## 💼 experience
+## Experience
 
-**Software Engineering Intern (AI/ML) @ Peerprep** &nbsp;`Mar – May 2026`
-
-- built a marksheet extraction pipeline: OpenCV, a fine-tuned YOLOv8 to identify the board, Table Transformer for layout
-- structure-preserving OCR (LLM Whisperer) for marksheets with messy layouts and tables
-- React frontend + async FastAPI/MySQL backend → about **30 seconds per document**, end to end
-
-`Python` `OpenCV` `YOLOv8` `Table Transformer` `FastAPI` `MySQL` `React`
+**Software Engineering Intern (AI/ML) — Peerprep** &nbsp;·&nbsp; `Mar 2026 – May 2026`
+- Built a marksheet extraction pipeline using **OpenCV**, fine-tuned **YOLOv8** (board detection), and **Table Transformer** (layout detection) across diverse school and college formats.
+- Integrated structure-preserving OCR (**LLM Whisperer**) for complex layouts and multi-column tables.
+- Delivered a **React** frontend and asynchronous **FastAPI / MySQL** backend processing documents in **~30 s end to end**.
 
 ---
 
-## 🔨 things i built
+## Featured Projects
 
-### 🏙️ CitySense — *why does that pothole keep coming back?* &nbsp;`Oct – Nov 2026`
+### 1. [CitySense](https://github.com/Adityakeerti/CitySense) — Civic Root-Cause Diagnosis & Traffic Digital Twin
+`Oct – Nov 2026` · Multi-agent AI · Reinforcement Learning · Simulation
 
-> a pothole, a damp wall and a water-pressure dip land in three different departments. they're often the same leaking pipe.
-
-- traces recurring civic complaints back to the infrastructure fault behind them, and names the department that owns it
-- LangGraph planner routes citizen requests to specialist agents: complaint filing, emergency response, hybrid-RAG answers (Hindi/English)
-- tested on two fault-injection simulations: a synthetic city (water, sewer, waste, streetlights) and a traffic twin of a 10-junction Dehradun corridor
-- **89% top-cause accuracy** over 118 benchmark runs, using shockwave analysis + counterfactual replays
-- Double DQN written from scratch in NumPy decides what to inspect first: wasted repairs **~45 → under 4** per episode
-- a second RL agent (PyTorch) runs traffic signals within safety limits: **27% shorter queues** than fixed-time signals
-
-*all numbers are from simulation, not a live city.*
+- Multi-service platform that traces recurring civic complaints (potholes, damp walls, pressure drops, outages) back to their underlying infrastructure fault and owning department.
+- **LangGraph** planner routes requests to specialist agents for complaint filing, emergency response, and **hybrid-RAG** retrieval (Hindi/English).
+- Validated on two fault-injection simulations (synthetic city networks + 10-junction Dehradun traffic twin) with shockwave analysis and counterfactual replays: **89% top-cause accuracy** across 118 benchmark runs.
+- **Double DQN** (built from scratch in NumPy) prioritizes inspections, reducing wasted repairs from **~45 to < 4 per episode**; a **PyTorch** RL agent optimizes traffic signals for **27% shorter average queues** than fixed-time signals *(all metrics from simulation)*.
 
 `Python` `PyTorch` `NumPy` `LangGraph` `FastAPI` `PostgreSQL/pgvector` `llama.cpp` `React`
 
 ---
 
-### 📄 [DOC-OC v2](https://github.com/Adityakeerti/DOC-OC-LLM) — *a whole OCR pipeline, replaced by one local model* &nbsp;`Sep – Oct 2026` &nbsp;·&nbsp; [live demo](https://adityacodes404-doc-oc.hf.space/)
+### 2. [Twiggy](https://github.com/Adityakeerti/Twiggy) — Safe AI Food Ordering over Remote MCP
+`Dec 2026` · Model Context Protocol · AI Agents · Guardrails · *India AI Open (Round 2)*
 
-> runs on a 6 GB laptop GPU. no cloud, no API bill.
+- Exposes **120 restaurants and 3,000 dishes across 6 Indian cities** through a Commerce API, a remote **Streamable HTTP MCP server (`/mcp`)**, and a streaming **Genie** React agent UI consuming the same `/mcp` endpoint.
+- Implements **8 typed Zod-validated MCP tools** with per-user Bearer auth and code-level guardrails, including single-use, expiring, cart-hash-bound confirmation IDs and high-value order checks (`> ₹2,000`).
+- Ships with built-in `node:sqlite`, live SSE order-status tracking, `ARCHITECTURE.md`, automated tests, and eval contracts.
 
-- swapped a multi-stage OCR + CV cascade for a single pass of **Gemma 4 E2B** (Q4, 3.2 GB VRAM) on llama.cpp, picked after benchmarking Qwen2.5-VL-3B and UI-TARS-7B
-- **27 s → 6.3 s per page (4.3×)**: reasoning-token suppression, full GPU offload, FlashAttention, 1600 px input cap
-- JSON schema compiled to a GBNF grammar, so output is always valid; then Pydantic + arithmetic checks fix column shifts
-- tested on 37 marksheets from CBSE, ICSE/ISC and state boards
-
-`Python` `Gemma 4` `llama.cpp` `GBNF` `Pydantic` `PyMuPDF` `FastAPI`
+`TypeScript` `MCP` `Node.js` `React` `Tailwind CSS` `Zod` `SQLite` `Vitest`
 
 ---
 
-### 🏥 [Anand Kosh](https://github.com/Adityakeerti/anand-kosh) — *clinical records for a real clinic* &nbsp;`Jul – Aug 2026`
+### 3. [Anand Kosh](https://github.com/Adityakeerti/anand-kosh) — Clinical Records & Operations System
+`Jul – Aug 2026` · Full-Stack · Healthcare · [Demo Video](https://drive.google.com/file/d/1H24JK3JeTRRvMnvjaV_V9Eo29FDj8buU/view?usp=sharing)
 
-> used by operators in a government hospital department clinic.
+- Deployed for operators in a **government hospital department clinic** to manage **50+ patient records**, medical documents, reminders, and scheduling.
+- Implements **RBAC** for administrators, medical staff, and clinical observers with granular permissions across records, uploads, reporting, and scheduling.
+- Built on **Prisma + Neon PostgreSQL**, **Google Drive API** document archival, and full activity audit logging.
 
-- manages 50+ patient records, documents, reminders and scheduling
-- role-based access for administrators, medical staff and clinical observers
-- Prisma + Neon PostgreSQL, Google Drive API for documents, audit logging
-
-`TypeScript` `Next.js` `Prisma` `PostgreSQL` `Google Drive API`
-
----
-
-### more
-
-- [**Advanzia AutoLend**](https://github.com/Adityakeerti/Credit_Limit_Adjust_RL): RL credit-limit optimization, Dueling Double DQN + Cox hazard model
-- [**Campus Intel**](https://github.com/Adityakeerti/CampusIntel): campus platform with RAG assistant, marksheet correction flow, phone-camera library scanner
-- [**Resume Rank AI**](https://github.com/Adityakeerti/resumeRankerAi): embeddings → NLI gate → cross-encoder reranker to shortlist resumes on CPU
+`TypeScript` `Next.js` `Prisma` `PostgreSQL (Neon)` `Google Drive API`
 
 ---
 
-## 🖌️ the tech wall
+### 4. [Advanzia AutoLend](https://github.com/Adityakeerti/Credit_Limit_Adjust_RL) — RL Credit-Limit Optimization
+`HackTheWinter Finalist` · Deep RL · Survival Analysis · [Live Demo](https://autocreditrl.vercel.app)
+
+- Autonomous monthly credit-limit optimization coupling a **Dueling Double DQN** policy network with **Cox Proportional Hazards** survival modeling (`lifelines`) across **10,000+ synthetic borrower profiles**.
+- Decoupled architecture with a **Spring Boot 4** banking core, **Apache Kafka** event bus, **FastAPI / PyTorch** quant service, and **React** dashboard.
+
+`Python` `PyTorch` `Java` `Spring Boot` `FastAPI` `Kafka` `React` `Docker`
+
+---
+
+### Additional Projects
+
+- **[CampusIntel](https://github.com/Adityakeerti/CampusIntel)** — Multi-service campus platform with a **LangGraph + FAISS** RAG assistant, marksheet correction workflow (YOLOv8 / Table Transformer / OCR), and camera-barcode library system. &nbsp;·&nbsp; [Live Site](https://campusintel-phase2.onrender.com/)
+- **[IME-MariTHON](https://github.com/Adityakeerti/IME-MariTHON)** — **1st Place, MariTHON National Hackathon**: maritime Statement of Facts (SOF) document extraction and laytime calculator.
+- **[DOC-OC v2](https://github.com/Adityakeerti/DOC-OC-LLM)** — Offline local VLM marksheet extractor (**Gemma 4 E2B** on `llama.cpp` + GBNF constrained decoding, `27 s → 6.3 s` / page on a 6 GB RTX 4050, evaluated on 37 marksheets). &nbsp;·&nbsp; [Live Demo](https://doc-oc-llm.vercel.app/)
+- **[Stillroom (fal-creative-agent)](https://github.com/Adityakeerti/fal-creative-agent)** — Conversational product-image generation and iterative editing agent with before/after comparison and run recovery.
+
+---
+
+## Achievements
+
+- 🥇 **1st Place — MariTHON National Hackathon:** Built a Google Cloud Vertex AI pipeline extracting structured JSON from maritime documents, adopted by the **Integrated Maritime Exchange** for its production backend.
+- 🏁 **Finalist — HackTheWinter National Hackathon:** RL credit-limit optimization (Dueling Double DQN + Cox Proportional Hazards) across 10,000+ synthetic borrower profiles.
+- 🏛️ **Finalist — India Innovates 2026:** Reached the physical finale (**top 500 of 10,000+ teams**) at Bharat Mandapam, New Delhi.
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" height="42" title="languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,ts,react,nextjs&theme=dark" height="40" alt="Languages and Frontend"/>
 &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" height="42" title="AI/ML"/>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,fastapi,postgres,mysql&theme=dark" height="40" alt="AI/ML and Backend"/>
 &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql&theme=dark" height="42" title="backend + databases"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=react,ts&theme=dark" height="42" title="frontend"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=gcp,docker,git&theme=dark" height="42" title="cloud + tools"/>
+<img src="https://skillicons.dev/icons?i=prisma,gcp,docker,git,github&theme=dark" height="40" alt="Cloud and Tools"/>
 
 </div>
 
 ---
 
-## 🏆 hackathons
-
-🥇 **1st place, MariTHON National Hackathon**: Google Cloud Vertex AI pipeline that pulls structured JSON out of maritime documents. the Integrated Maritime Exchange adopted it for their production backend.
-
-🏁 **finalist, HackTheWinter National Hackathon**: RL credit-limit optimization (Dueling Double DQN + Cox Proportional Hazards) over 10,000+ synthetic borrower profiles.
-
-🏛️ **finalist, India Innovates 2026**: made the physical finale at Bharat Mandapam, New Delhi (top 500 of 10,000+ teams).
-
----
+## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adityakeerti&bg_color=0d0d0d&color=c9a96e&line=c9a96e&point=e8d5a8&area=true&hide_border=true&custom_title=proof+that+i+actually+code" width="95%"/>
+<img src="https://streak-stats.demolab.com/?user=Adityakeerti&theme=dark&hide_border=true&background=0d0d0d&ring=c9a96e&fire=c9a96e&currStreakLabel=c9a96e&sideLabels=cccccc&dates=888888" height="165" alt="GitHub Streak"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Adityakeerti&show_icons=true&bg_color=0d0d0d&title_color=c9a96e&text_color=888888&icon_color=c9a96e&hide_border=true&include_all_commits=true&count_private=true" height="160"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityakeerti&layout=compact&bg_color=0d0d0d&title_color=c9a96e&text_color=888888&hide_border=true&langs_count=6" height="160"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adityakeerti&bg_color=0d0d0d&color=c9a96e&line=c9a96e&point=e8d5a8&area=true&hide_border=true&custom_title=Contribution+Activity" width="95%" alt="Contribution Activity Graph"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:1a1a2e&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:1a1a2e&height=90&section=footer" width="100%" alt="Footer"/>
 
 </div>
